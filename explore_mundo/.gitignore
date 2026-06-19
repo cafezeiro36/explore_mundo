@@ -1,0 +1,27 @@
+# Arquivos e diretórios gerados pelo Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Específicos de plataforma
+.gradle/
+local.properties
+*.keystore
+*.jks
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
